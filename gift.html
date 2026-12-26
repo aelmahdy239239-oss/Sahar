@@ -38,7 +38,21 @@
     </header>
 
     <!-- ============ COUNTER ============ -->
-    <section class="section birthday-note-section" id="counter"><div class="section-head reveal birthday-note"><span class="kicker">بداية صغيرة</span><h2>كل خطوة بتقربك من حلمك</h2><p>عارف إن طريق البكالوريا محتاج صبر ومجهود، خصوصًا مع حلمك في مجال الطب. خليكي فاكرة إن التقدم مش لازم يكون سريع كل يوم؛ المهم تكملي وتتعلمي من كل خطوة، وتدي لنفسك فرصة ترتاحي لما تحتاجي.</p><span class="rule"></span></div></section>
+    <!-- ============ BIRTHDAY COUNTER ============ -->
+    <section class="section" id="since">
+      <div class="section-head reveal">
+        <span class="kicker">من يوم ميلادك</span>
+        <h2>سنين وأيام من يوم 7 أكتوبر 2010</h2>
+        <p>عداد بسيط بيحسب الوقت من يوم ميلادك لحد دلوقتي.</p>
+        <span class="rule"></span>
+      </div>
+      <div class="counter-grid reveal" id="birthdayCounter" aria-live="off">
+        <div class="tile"><b id="birthYears">0</b><span>سنة</span></div>
+        <div class="tile"><b id="birthMonths">0</b><span>شهر</span></div>
+        <div class="tile"><b id="birthDays">0</b><span>يوم</span></div>
+        <div class="tile"><b id="birthHours">0</b><span>ساعة</span></div>
+      </div>
+    </section>
 
     <!-- ============ SINCE WE MET ============ -->
     
@@ -283,11 +297,17 @@
       <div class="section-head reveal">
         <span class="kicker">ألبوم</span>
         <h2>مساحة صور سحر</h2>
-        <p>هنضيف صورك هنا لما ترفعيها.</p>
+        <p>صورك، زي ما رفعتيها.</p>
         <span class="rule"></span>
       </div>
 
-      <div class="media-placeholders reveal"><div class="media-placeholder">مساحة الصورة الأولى لسحر<br />هنا هنضيف الصورة لما ترفعيها</div><div class="media-placeholder">مساحة الصورة الثانية لسحر<br />هنا هنضيف الصورة لما ترفعيها</div><div class="media-placeholder">مساحة إضافية للصور أو الفيديو<br />جاهزة لإضافة المحتوى لاحقًا</div></div></section>
+      <div class="sahar-gallery reveal">
+        <figure class="sahar-photo"><img src="Screenshot_20261226_155429_TikTok.jpg" alt="صورة من ألبوم سحر" loading="lazy" /><figcaption>لحظة من ألبومك</figcaption></figure>
+        <figure class="sahar-photo"><img src="Screenshot_20261226_155433_TikTok.jpg" alt="صورة من ألبوم سحر" loading="lazy" /><figcaption>ذكرى جميلة</figcaption></figure>
+        <figure class="sahar-photo"><img src="Screenshot_20261226_155436_TikTok.jpg" alt="صورة من ألبوم سحر" loading="lazy" /><figcaption>من صورك</figcaption></figure>
+        <figure class="sahar-photo"><img src="Screenshot_20261226_155440_TikTok.jpg" alt="صورة من ألبوم سحر" loading="lazy" /><figcaption>صورة من ألبومك</figcaption></figure>
+      </div>
+    </section>
 
     <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
       <button class="lightbox-close" id="lightboxClose" type="button" aria-label="اقفلي">&times;</button>
