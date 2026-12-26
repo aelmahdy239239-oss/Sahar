@@ -152,7 +152,7 @@
     const card = document.querySelector(".gate-card");
     let tries = 0;
 
-    const KEYS = ["2026"];
+    const KEYS = ["7102010"];
 
     const normalize = (raw) =>
       String(raw)
@@ -169,7 +169,7 @@
       card.classList.add("shake");
       tries++;
       if (tries >= 3 && hintEl) {
-        hintEl.innerHTML = "كلمة السر: <b>2026</b>";
+        hintEl.innerHTML = "تاريخ الميلاد: <b>7/10/2010</b>";
       }
     };
 
@@ -195,6 +195,48 @@
         input.focus({ preventScroll: true });
       } catch (e) {}
     }, 800);
+  })();
+
+  /* ---------------------------------------------------------
+     birthday counter · 7 October 2010
+     --------------------------------------------------------- */
+
+  (function birthdayCounter() {
+    const yearsEl = $("birthYears");
+    const monthsEl = $("birthMonths");
+    const daysEl = $("birthDays");
+    const hoursEl = $("birthHours");
+    if (!yearsEl || !monthsEl || !daysEl || !hoursEl) return;
+
+    const birth = new Date(2010, 9, 7, 0, 0, 0);
+
+    const update = () => {
+      const now = new Date();
+      let years = now.getFullYear() - birth.getFullYear();
+      let cursor = new Date(birth.getFullYear() + years, birth.getMonth(), birth.getDate());
+      if (cursor > now) {
+        years--;
+        cursor = new Date(birth.getFullYear() + years, birth.getMonth(), birth.getDate());
+      }
+
+      let months = 0;
+      while (months < 11) {
+        const next = new Date(cursor.getFullYear(), cursor.getMonth() + 1, cursor.getDate());
+        if (next > now) break;
+        cursor = next;
+        months++;
+      }
+
+      const days = Math.floor((now - cursor) / 86400000);
+      const hours = now.getHours();
+      yearsEl.textContent = years.toLocaleString("ar-EG");
+      monthsEl.textContent = months.toLocaleString("ar-EG");
+      daysEl.textContent = days.toLocaleString("ar-EG");
+      hoursEl.textContent = hours.toLocaleString("ar-EG");
+    };
+
+    update();
+    setInterval(update, 60000);
   })();
 
   /* ---------------------------------------------------------
