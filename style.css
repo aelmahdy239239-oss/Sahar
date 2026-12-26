@@ -2726,7 +2726,9 @@ figure.img-missing,
   50% { opacity:1; transform:scale(1.18) rotate(18deg); }
 }
 #since .counter-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-auto-flow: row;
   gap: 11px;
 }
 #since .tile {
