@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#080409" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>سحر — حاجة صغيرة ليكي</title>
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="ground"></div>
+    <div class="vignette"></div>
+    <div class="progress" id="progress"></div>
+    <div class="hearts" id="hearts" aria-hidden="true"></div>
+    <div class="dust" id="dust" aria-hidden="true"></div>
+    <div class="roses" id="roses" aria-hidden="true"></div>
+
+    <!-- ============ HERO ============ -->
+    <header class="hero" id="hero">
+      
+
+      <span class="kicker">من غير مناسبة، وعلشان إنتي</span>
+
+      <h1 class="hero-name">سحر</h1>
+      <p class="hero-latin">Sahar</p>
+
+      <p class="hero-line"><span id="typed"></span><i class="caret" id="caret"></i></p>
+
+      <a class="btn hero-cta" href="#counter">ابدئي من هنا</a>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>انزلي</span>
+        <i></i>
+      </div>
+    </header>
+
+    <!-- ============ COUNTER ============ -->
+    <section class="section birthday-note-section" id="counter"><div class="section-head reveal birthday-note"><span class="kicker">بداية صغيرة</span><h2>كل خطوة بتقربك من حلمك</h2><p>عارف إن طريق البكالوريا محتاج صبر ومجهود، خصوصًا مع حلمك في مجال الطب. خليكي فاكرة إن التقدم مش لازم يكون سريع كل يوم؛ المهم تكملي وتتعلمي من كل خطوة، وتدي لنفسك فرصة ترتاحي لما تحتاجي.</p><span class="rule"></span></div></section>
+
+    <!-- ============ SINCE WE MET ============ -->
+    
+
+    <!-- ============ TODAY'S MESSAGE ============ -->
+    <section class="section" id="today">
+      <div class="section-head reveal">
+        <span class="kicker">كل يوم حاجة</span>
+        <h2>رسالة النهاردة</h2>
+        <p>الرسالة دي بتتغير لوحدها كل يوم. افتحيها في أي وقت، هتلاقي فيها حاجة ليكي.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="deck-card reveal" id="todayCard">
+        <span class="deck-tag" id="todayTag">النهاردة</span>
+        <p class="deck-text" id="todayText"></p>
+      </div>
+
+      <div class="deck-bar reveal">
+        <button class="btn btn-ghost" id="todayNext" type="button">رسالة تانية</button>
+        <span class="deck-count" id="todayCount"></span>
+      </div>
+    </section>
+
+    <!-- ============ MATRIX HEART ============ -->
+    <section class="section" id="heart">
+      <div class="section-head reveal">
+        <span class="kicker">حاجة مخصوص ليكي</span>
+        <h2>مساحة هادية ليكي</h2>
+        <p>خدي وقتك في التصفح، ومفيش أي حاجة مطلوبة منك.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="matrix-shell reveal" id="matrixShell">
+        <canvas id="matrixCanvas"></canvas>
+        <div class="matrix-hint">المسي الشاشة تشوفيه من الأول</div>
+      </div>
+
+      <p class="matrix-caption reveal">
+        دي مساحة صغيرة معمولة علشان تفكرك إنك تستاهلي الهدوء والراحة.
+      </p>
+    </section>
+
+    <!-- ============ MESSAGES DECK ============ -->
+    <section class="section" id="messages">
+      <div class="section-head reveal">
+        <span class="kicker">كلام بسيط</span>
+        <h2>كلام يهون عليكي</h2>
+        <p>كل مرة تدوسي هتلاقي كلمة مواساة أو تذكير بسيط.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="deck-card reveal" id="deckCard">
+        <span class="deck-tag" id="deckTag">طمنة</span>
+        <p class="deck-text" id="deckText"></p>
+      </div>
+
+      <div class="deck-bar reveal">
+        <button class="btn btn-ghost" id="deckNext" type="button">رسالة تانية</button>
+        <span class="deck-count" id="deckCount"></span>
+      </div>
+    </section>
+
+    <!-- ============ ROSE PETALS ============ -->
+    <section class="section" id="petals">
+      <div class="section-head reveal">
+        <span class="kicker">وردة</span>
+        <h2>كل ورقة رسالة</h2>
+        <p>اختاري أي ورقة واقري الرسالة اللي تحتها.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="petal-wrap reveal">
+        <div class="petal-flower">
+          <button class="petal" data-i="0" style="--rot: 0deg" aria-label="ورقة 1"><span></span></button>
+          <button class="petal" data-i="1" style="--rot: 60deg" aria-label="ورقة 2"><span></span></button>
+          <button class="petal" data-i="2" style="--rot: 120deg" aria-label="ورقة 3"><span></span></button>
+          <button class="petal" data-i="3" style="--rot: 180deg" aria-label="ورقة 4"><span></span></button>
+          <button class="petal" data-i="4" style="--rot: 240deg" aria-label="ورقة 5"><span></span></button>
+          <button class="petal" data-i="5" style="--rot: 300deg" aria-label="ورقة 6"><span></span></button>
+          <span class="petal-core"></span>
+        </div>
+
+        <div class="petal-msg" id="petalMsg">
+          <p>مفيش ورقة مفتوحة لسه. المسي واحدة.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCRATCH ============ -->
+    <section class="section" id="scratch">
+      <div class="section-head reveal">
+        <span class="kicker">كارت الحك</span>
+        <h2>اخربش هنا</h2>
+        <p>احتكي على الكارت بإصبعك لحد ما الكلام اللي تحته يبان.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="scratch-box reveal">
+        <div class="scratch-text">
+          <strong>خديها مني</strong>
+          <span>إنتي مش لوحدك في أي حاجة. واتمني تلاقي دايمًا حد آمن يسمعك من غير حكم.</span>
+        </div>
+        <canvas id="scratchCanvas"></canvas>
+        <span class="scratch-hint" id="scratchHint">اخربش هنا</span>
+      </div>
+    </section>
+
+    <!-- ============ STARS ============ -->
+    <section class="section" id="stars">
+      <div class="section-head reveal">
+        <span class="kicker">سماء صغيرة</span>
+        <h2>دوسي على نجمة</h2>
+        <p>كل نجمة فيها كلمة مني ليكي، أتمنى تفتكريها كل يوم.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="sky reveal" id="sky">
+        <button class="star" data-i="0" style="left: 18%; top: 22%" aria-label="نجمة 1"></button>
+        <button class="star" data-i="1" style="left: 44%; top: 12%" aria-label="نجمة 2"></button>
+        <button class="star" data-i="2" style="left: 72%; top: 24%" aria-label="نجمة 3"></button>
+        <button class="star" data-i="3" style="left: 28%; top: 44%" aria-label="نجمة 4"></button>
+        <button class="star" data-i="4" style="left: 58%; top: 42%" aria-label="نجمة 5"></button>
+        <button class="star" data-i="5" style="left: 84%; top: 46%" aria-label="نجمة 6"></button>
+        <button class="star" data-i="6" style="left: 14%; top: 64%" aria-label="نجمة 7"></button>
+        <button class="star" data-i="7" style="left: 46%; top: 62%" aria-label="نجمة 8"></button>
+        <button class="star" data-i="8" style="left: 76%; top: 66%" aria-label="نجمة 9"></button>
+        <div class="sky-line" id="skyLine">السماء مستنية منك لمسة.</div>
+      </div>
+
+      
+
+    </section>
+
+    <!-- ============ REASONS ============ -->
+    <section class="section" id="reasons">
+      <div class="section-head reveal">
+        <span class="kicker">كلام يخصك</span>
+        <h2>حاجات تستاهلي تفتكريها</h2>
+        <p>دوسي على أي كارت، وشوفي السبب اللي وراه.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="reasons-grid reveal" id="reasonsGrid"></div>
+
+      
+
+    </section>
+
+    <!-- ============ LETTER GAME ============ -->
+    <section class="section" id="game-letters">
+      <div class="section-head reveal">
+        <span class="kicker">لعبة 1</span>
+        <h2>لمّي حروف اسمك</h2>
+        <p>دوسي على الحروف بالترتيب: S A H A R. لما تخلصي، هتفتحلك رسالة تشجيع.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="reveal">
+        <div class="letters-grid" id="lettersGrid"></div>
+        <p class="game-status" id="lettersStatus">ابدئي بحرف الـ S</p>
+
+        <div class="reward" id="lettersReward">
+          <p>
+            خلصتيها. والرسالة اللي كانت مقفولة بتقول:<br /><br />
+            إنتي بتحطي في كل حاجة بتعمليها حاجة منك، وده اللي بيخلي أي حاجة تخصك تبقى أحلى.
+            حتى الحروف لما بتتجمع بإيدك، بتبقى اسمك.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUIZ ============ -->
+    <section class="section" id="game-quiz">
+      <div class="section-head reveal">
+        <span class="kicker">لعبة 2</span>
+        <h2>توقعي الإجابة</h2>
+        <p>أسئلة خفيفة عن الراحة والتعامل مع الأيام الصعبة.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="quiz reveal" id="quiz">
+        <div class="quiz-dots" id="quizDots"></div>
+        <p class="quiz-q" id="quizQ"></p>
+        <div class="quiz-opts" id="quizOpts"></div>
+        <p class="quiz-react" id="quizReact"></p>
+      </div>
+    </section>
+
+    <!-- ============ WISHES ============ -->
+    <section class="section" id="wishes-section">
+      <div class="section-head reveal">
+        <span class="kicker">أمنياتي</span>
+        <h2>حاجات نفسي فيها ليكي</h2>
+        <p>دوسي على كل سطر، وهتلاقي اللي تحته.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="wishes reveal" id="wishes"></div>
+    </section>
+
+    <!-- ============ VAULT ============ -->
+    <section class="section" id="vault-section">
+      <div class="section-head reveal">
+        <span class="kicker">الخزنة</span>
+        <h2>3 رسائل تشجيع</h2>
+        <p>كل رسالة بتفتح لما تخلصي حاجة في الموقع. لسه في حاجات مستنياكي.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="progress-chips reveal" id="chips">
+        <span class="chip" id="chipLetters">لعبة الحروف</span>
+        <span class="chip" id="chipStars">كل النجوم</span>
+        <span class="chip" id="chipScratch">كارت الحك</span>
+      </div>
+
+      <div class="vault reveal">
+        <div class="env locked" id="env1">
+          <div class="env-head"><span class="seal">1</span><span class="env-body"><b>افتكري إنك كفاية</b><span id="env1Hint">تفتح بعد لعبة الحروف</span></span></div>
+          <div class="env-content">قيمتك مش مرتبطة برأي حد أو تجربة عدت عليكي. متخليش لحظة صعبة تخليكي تنسي ده.</div>
+        </div>
+        <div class="env locked" id="env2">
+          <div class="env-head"><span class="seal">2</span><span class="env-body"><b>لو اليوم كان تقيل</b><span id="env2Hint">تفتح بعد النجوم</span></span></div>
+          <div class="env-content">خدي وقتك وراحتك. مش لازم تشرحي مشاعرك أو تكوني بخير قدام أي حد.</div>
+        </div>
+        <div class="env locked" id="env3">
+          <div class="env-head"><span class="seal">3</span><span class="env-body"><b>رفقًا بنفسك</b><span id="env3Hint">تفتح بعد كارت الحك</span></span></div>
+          <div class="env-content">لو اتعصبتي أو عيطتي، متختزليش نفسك في اللحظة دي. تقدري تراجعي أي موقف بهدوء ومن غير جلد ذات.</div>
+        </div>
+      </div>
+      <div class="last-note" id="lastNote">
+        <h3>دعوة من أحمد ليكي</h3>
+        <p>ربنا يوفقك في دراستك، ويشرح صدرك، ويبارك في وقتك ومجهودك، ويكتبلك الخير في طريقك، ويجعلك دكتورة ناجحة تنفعي الناس بعلمك ورحمتك.</p>
+      </div>
+    </section>
+
+    <!-- ============ STATIONS ============ -->
+    
+
+    <!-- ============ ALBUM BOOK ============ -->
+    <section class="section" id="album">
+      <div class="section-head reveal">
+        <span class="kicker">ألبوم</span>
+        <h2>مساحة صور سحر</h2>
+        <p>هنضيف صورك هنا لما ترفعيها.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="media-placeholders reveal"><div class="media-placeholder">مساحة الصورة الأولى لسحر<br />هنا هنضيف الصورة لما ترفعيها</div><div class="media-placeholder">مساحة الصورة الثانية لسحر<br />هنا هنضيف الصورة لما ترفعيها</div><div class="media-placeholder">مساحة إضافية للصور أو الفيديو<br />جاهزة لإضافة المحتوى لاحقًا</div></div></section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="اقفلي">&times;</button>
+      <figure>
+        <img id="lightboxImg" alt="" />
+        <figcaption id="lightboxCap"></figcaption>
+      </figure>
+    </div>
+
+    <!-- ============ BREATHE ============ -->
+    <section class="section" id="breathe">
+      <div class="section-head reveal">
+        <span class="kicker">لو اليوم تقيل</span>
+        <h2>خدي نفس معايا</h2>
+        <p>لو نفسك ضايق أو دماغك زحمة، اقعدي هنا دقيقة. مش مطلوب منك حاجة غير إنك تتنفسي.</p>
+        <span class="rule"></span>
+      </div>
+
+      <div class="breathe-wrap reveal">
+        <button class="breathe-circle" id="breatheBtn" type="button">
+          <span class="breathe-ring"></span>
+          <span class="breathe-core"><b id="breatheLabel">ابدئي</b></span>
+        </button>
+        <p class="breathe-hint" id="breatheHint">دقيقة واحدة بس، وبعدها نكمل.</p>
+      </div>
+
+      <p class="total-line reveal">
+        ولو حسيتي إنك محتاجة حد، أتمنى تلاقي دايمًا شخص آمن يسمعك من غير حكم.
+      </p>
+
+      
+
+    </section>
+
+    <!-- ============ LETTER ============ -->
+    <section class="section" id="letter">
+      <div class="section-head reveal">
+        <span class="kicker">الرسالة</span>
+        <h2>رسالة بسيطة ليكي</h2>
+        <span class="rule"></span>
+      </div>
+
+      
+
+      <article class="letter-card reveal">
+        <p class="lead">يا سحر، دي مساحة صغيرة معمولة علشان تفكرك بحلمك وبكل خطوة بتاخديها ناحيته.</p><p>عارف إن البكالوريا فيها ضغط ومذاكرة وتحديات، لكن متخليش يوم صعب يخليكي تشكي في قدرتك. كل درس بتفهميه، وكل محاولة بتعمليها، وكل مرة بترجعي تكملي فيها، دي خطوة حقيقية لقدام.</p><p>خلي هدفك قدامك، وامشي له بهدوء وتنظيم. اسألي لما حاجة تقف معاكي، واحتفلي بتقدمك حتى لو كان بسيط، ومتقارنيش رحلتك برحلة أي حد تاني.</p><p>وحلم الطب محتاج علم وصبر ورحمة، وربنا قادر يفتحلك أبواب الخير ويعينك على الطريق. أتمنى أشوفك محققة اللي بتتمنيه، وأفضل دكتورة بإذن الله.</p><p>ربنا يوفقك ويقويكي ويبارك في تعبك، ويكتبلك النجاح والقبول وراحة البال.</p><span class="letter-mark"></span><div class="sign">من أحمد ليكي<b>كمّلي، خطوة خطوة هتوصلي</b></div></article>
+    </section>
+
+    <!-- ============ FINALE ============ -->
+    <section class="finale" id="finale">
+      <div class="section-head reveal">
+        <span class="kicker">آخر حاجة</span>
+        <h2>افتحي آخر رسالة</h2>
+      </div>
+
+      <button class="gift-box reveal" id="gift" type="button" aria-label="افتحي الهدية">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <linearGradient id="giftBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff8fa3" />
+              <stop offset="1" stop-color="#c2185b" />
+            </linearGradient>
+            <linearGradient id="giftRib" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffe6a8" />
+              <stop offset="1" stop-color="#e0a92f" />
+            </linearGradient>
+          </defs>
+          <rect x="14" y="42" width="72" height="46" rx="6" fill="url(#giftBody)" />
+          <rect x="10" y="30" width="80" height="16" rx="5" fill="#ffb3c1" />
+          <rect x="44" y="30" width="12" height="58" fill="url(#giftRib)" />
+          <path
+            d="M50 30c-6-12-22-14-24-4-2 8 12 6 24 4zm0 0c6-12 22-14 24-4 2 8-12 6-24 4z"
+            fill="url(#giftRib)"
+          />
+          <circle cx="50" cy="30" r="4" fill="#fff4ee" opacity="0.9" />
+        </svg>
+      </button>
+
+      <div class="hidden-message" id="hiddenMessage">
+        <p>
+          مش لازم تكوني قوية طول الوقت يا سحر، ومن حقك تاخدي وقتك وتهدي من غير ما تضغطي على نفسك. افتكري إنك تستاهلي كل خير، وإن الأيام الصعبة مش بتفضل زي ما هي. دي هدية بسيطة، أتمنى تكون رسمت ابتسامة ولو صغيرة على وشك.
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      رسالة تشجيع · لسحر
+      <span>Ahmed · For Sahar</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
