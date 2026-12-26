@@ -206,7 +206,9 @@
     const monthsEl = $("birthMonths");
     const daysEl = $("birthDays");
     const hoursEl = $("birthHours");
-    if (!yearsEl || !monthsEl || !daysEl || !hoursEl) return;
+    const minutesEl = $("birthMinutes");
+    const secondsEl = $("birthSeconds");
+    if (!yearsEl || !monthsEl || !daysEl || !hoursEl || !minutesEl || !secondsEl) return;
 
     const birth = new Date(2010, 9, 7, 0, 0, 0);
 
@@ -227,16 +229,25 @@
         months++;
       }
 
-      const days = Math.floor((now - cursor) / 86400000);
-      const hours = now.getHours();
+      let remainder = now.getTime() - cursor.getTime();
+      const days = Math.floor(remainder / 86400000);
+      remainder -= days * 86400000;
+      const hours = Math.floor(remainder / 3600000);
+      remainder -= hours * 3600000;
+      const minutes = Math.floor(remainder / 60000);
+      remainder -= minutes * 60000;
+      const seconds = Math.floor(remainder / 1000);
+
       yearsEl.textContent = years.toLocaleString("ar-EG");
       monthsEl.textContent = months.toLocaleString("ar-EG");
       daysEl.textContent = days.toLocaleString("ar-EG");
       hoursEl.textContent = hours.toLocaleString("ar-EG");
+      minutesEl.textContent = minutes.toLocaleString("ar-EG");
+      secondsEl.textContent = seconds.toLocaleString("ar-EG");
     };
 
     update();
-    setInterval(update, 60000);
+    setInterval(update, 1000);
   })();
 
   /* ---------------------------------------------------------
